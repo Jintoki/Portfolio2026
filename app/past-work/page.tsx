@@ -2,97 +2,126 @@
 
 import Link from 'next/link'
 import { motion } from 'framer-motion'
+import { ArrowUpRight } from 'lucide-react'
 import { getAssetPath } from '@/utils/assetPath'
 
 const workItems = [
   {
+    num: '01',
+    id: 'in-house-ai-products',
+    title: 'Enterprise AI Workspace & Decision Support',
+    company: 'Major Financial Institution (De-Identified)',
+    year: '2025 – Present',
+    status: 'White-Labeled Case Study',
+    description:
+      'Designing an internal AI-assisted product for regulated enterprise workflows. Built with removed-label mockups to showcase human-in-the-loop verification, source grounding, and decision support without exposing proprietary identifiers.',
+    tags: ['In-House AI', 'Human-in-the-Loop', 'Enterprise Systems', 'White-Labeled'],
+    banner: '/backend-gui-dashboard.png',
+  },
+  {
+    num: '02',
     id: 'ecommerce-redesign',
     title: 'E-Brokerage Platform Redesign',
-    description: 'A new trading platform reimagining what professional trading experience will look like',
-    tags: ['Product Design', 'Trading Platform', 'Design Systems'],
-    gradient: 'from-[#020c10] via-[#03191f] to-[#020c10]',
+    company: 'Questrade Pro',
+    year: '2024 – 2025',
+    status: 'Shipped / Open Beta',
+    description:
+      'A next-generation trading platform reimagining professional multi-workspace trading, high-frequency Time & Sales analytics, and federated Figma component architecture.',
+    tags: ['Product Design', 'Trading Platform', 'Design Systems', 'Multi-Workspace'],
+    banner: '/qpro-banner.png',
   },
-  // Temporarily hidden projects
-  // {
-  //   id: 'work-2',
-  //   title: 'Project Title 2',
-  //   description: 'Brief description of your second project',
-  //   tags: ['Mobile Design', 'User Research'],
-  //   gradient: 'from-gray-800 to-gray-600',
-  // },
-  // {
-  //   id: 'work-3',
-  //   title: 'Project Title 3',
-  //   description: 'Brief description of your third project',
-  //   tags: ['Desktop App', 'Strategy'],
-  //   gradient: 'from-black to-gray-800',
-  // },
+  {
+    num: '03',
+    id: 'best-buy-b2b-growth',
+    title: 'B2B Analytics & Seller Growth Platform',
+    company: 'Best Buy Canada',
+    year: '2022 – 2024',
+    status: 'Shipped • $500M FY24 Growth Value',
+    description:
+      'Drove qualified seller lead generation and adoption of a B2B analytics and knowledge base platform—contributing to $500M in FY24 growth value alongside site-wide search & facet systems.',
+    tags: ['B2B Analytics', 'Marketplace Growth', 'Search & Facets'],
+    banner: '/ui-library-contributions.png',
+  },
 ]
 
 export default function PastWork() {
   return (
-    <main className="min-h-screen pt-24 pb-16">
-      <div className="w-full mx-auto" style={{ paddingLeft: '32px', paddingRight: '32px' }}>
-        <motion.h1
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="text-5xl md:text-6xl font-bold mb-16 text-[#E5E5E5]"
-        >
-          Past Work
-        </motion.h1>
-
-        <div className="space-y-8">
-        {workItems.map((item, index) => (
-          <motion.div
-            key={item.id}
-            initial={{ opacity: 0, y: 30 }}
+    <main className="min-h-screen bg-[#090B0D] text-[#ECECEC] pt-28 pb-24">
+      <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-16">
+        {/* Clean Editorial Header */}
+        <section className="border-b border-white/10 pb-10 space-y-3">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400">
+            Selected Work
+          </p>
+          <motion.h1
+            initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: index * 0.1 }}
-            className="w-full"
+            className="text-4xl sm:text-6xl font-bold tracking-tight text-white"
           >
-            <Link href={`/past-work/${item.id}/`}>
-              <div className="group cursor-pointer">
-                <div
-                  className={`h-64 md:h-80 rounded-lg bg-gradient-to-r ${item.gradient} px-8 py-6 flex items-center justify-between gap-6 relative overflow-hidden transition-all duration-500 ease-out group-hover:scale-[1.02] group-hover:shadow-xl`}
-                  style={{
-                    willChange: 'transform',
-                    transform: 'translateZ(0)',
-                  }}
-                >
-                  <div className="relative z-10 max-w-xl">
-                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-3">
-                      {item.title}
-                    </h2>
-                    <p className="text-white/90 text-lg">
+            Case Studies
+          </motion.h1>
+        </section>
+
+        {/* Clean Editorial List */}
+        <div className="divide-y divide-white/10">
+          {workItems.map((item, index) => (
+            <motion.div
+              key={item.id}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: index * 0.08 }}
+              className="py-12"
+            >
+              <Link href={`/past-work/${item.id}/`} className="group block">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                  {/* Left Metadata (3 cols) */}
+                  <div className="lg:col-span-3 space-y-1.5 font-mono text-xs">
+                    <div className="text-gray-400">
+                      <span className="text-white font-medium">{item.num}</span> &mdash; {item.year}
+                    </div>
+                    <div className="text-gray-300 font-sans text-sm">{item.company}</div>
+                    <div className="text-[11px] text-gray-500 pt-1">{item.status}</div>
+                  </div>
+
+                  {/* Center Narrative (5 cols) */}
+                  <div className="lg:col-span-5 space-y-3">
+                    <div className="flex items-start justify-between gap-3">
+                      <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white group-hover:text-[#D4FF00] transition-colors leading-snug">
+                        {item.title}
+                      </h2>
+                      <ArrowUpRight className="w-5 h-5 text-gray-500 group-hover:text-[#D4FF00] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0 mt-1" />
+                    </div>
+
+                    <p className="text-sm sm:text-base text-gray-400 font-light leading-relaxed">
                       {item.description}
                     </p>
-                  </div>
-                  {item.id === 'ecommerce-redesign' && (
-                    <div className="relative w-1/3 h-full flex items-center justify-end">
-                      <div className="relative w-full h-40 md:h-48">
-                        <img
-                          src={getAssetPath('/qpro-banner.png')}
-                          alt="Questrade Pro closed beta trading interface"
-                          className="w-full h-full object-contain object-right drop-shadow-[0_10px_25px_rgba(0,0,0,0.7)]"
-                        />
-                      </div>
+
+                    <div className="flex flex-wrap gap-3 pt-2">
+                      {item.tags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="font-mono text-[11px] text-gray-500"
+                        >
+                          #{tag}
+                        </span>
+                      ))}
                     </div>
-                  )}
+                  </div>
+
+                  {/* Right Visual Preview (4 cols) */}
+                  <div className="lg:col-span-4">
+                    <div className="border border-white/10 bg-[#111518] aspect-[16/10] overflow-hidden relative group-hover:border-white/30 transition-all">
+                      <img
+                        src={getAssetPath(item.banner)}
+                        alt={item.title}
+                        className="w-full h-full object-cover object-left-top opacity-80 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-500"
+                      />
+                    </div>
+                  </div>
                 </div>
-                <div className="flex gap-2 flex-wrap" style={{ marginTop: '8px' }}>
-                  {item.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="px-3 py-1 bg-gray-800 rounded-full text-[#E5E5E5] text-sm"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </Link>
-          </motion.div>
-        ))}
+              </Link>
+            </motion.div>
+          ))}
         </div>
       </div>
     </main>

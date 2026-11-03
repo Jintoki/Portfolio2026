@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import Navigation from '@/components/Navigation'
+import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Andrew Cen - Product Designer',
-  description: 'Product Designer specializing in Web and Desktop applications',
+  title: 'Andrew Cen — Product Designer (Systems & AI)',
+  description: 'Toronto-based Product Designer (MASc Systems Design Engineering, UWaterloo) specializing in AI in-house products, complex financial systems, and scalable design architecture.',
 }
 
 export default function RootLayout({
@@ -13,10 +14,11 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
-      <body>
+    <html lang="en" suppressHydrationWarning>
+      <body className="bg-[#090B0D] text-[#ECECEC] antialiased selection:bg-[#D4FF00] selection:text-black" suppressHydrationWarning>
         <Navigation />
         {children}
+        <Footer />
       </body>
     </html>
   )

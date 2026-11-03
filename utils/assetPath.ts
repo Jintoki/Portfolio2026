@@ -20,8 +20,9 @@ export const getAssetPath = (path: string): string => {
     }
   }
   
-  // During build/SSR: use basePath for production builds
-  // This matches next.config.js: basePath is '/Portfolio2026' in production
-  const isProd = process.env.NODE_ENV === 'production'
-  return isProd ? `/${REPO_NAME}${normalizedPath}` : normalizedPath
+  // During build/SSR: use basePath when building on GitHub Actions / GitHub Pages
+  const isGitHubPages =
+    process.env.NEXT_PUBLIC_GITHUB_PAGES === 'true' ||
+    process.env.GITHUB_ACTIONS === 'true'
+  return isGitHubPages ? `/${REPO_NAME}${normalizedPath}` : normalizedPath
 }

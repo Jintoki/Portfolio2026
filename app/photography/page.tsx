@@ -2,12 +2,7 @@
 
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-
-// Helper to get asset path with basePath
-const getAssetPath = (path: string) => {
-  const basePath = process.env.NODE_ENV === 'production' ? '/Portfolio2026' : ''
-  return `${basePath}${path}`
-}
+import { getAssetPath } from '@/utils/assetPath'
 
 const images = [
   { id: 1, src: '/36496796_1917532515211119_4492353268390821888_n-28b39790-363b-405c-a66d-576faaa87cee.png', alt: 'Street view with historic tower' },
@@ -28,148 +23,80 @@ const images = [
 export default function Photography() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null)
 
-  const openModal = (id: number) => {
-    setSelectedImage(id)
-  }
-
-  const closeModal = () => {
-    setSelectedImage(null)
-  }
-
   return (
-    <main className="min-h-screen pt-24 px-8 pb-16">
-      <motion.h1
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="text-5xl md:text-6xl font-bold mb-16 text-[#E5E5E5]"
-      >
-        Photography
-      </motion.h1>
+    <main className="min-h-screen bg-[#090B0D] text-[#ECECEC] pt-28 pb-24">
+      <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-14">
+        {/* Clean Header */}
+        <section className="border-b border-white/10 pb-10 space-y-3">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400">
+            Visual Archive
+          </p>
+          <motion.h1
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="text-4xl sm:text-6xl font-bold tracking-tight text-white"
+          >
+            Photography
+          </motion.h1>
+        </section>
 
-      {/* Bento Box Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-        {images.map((img, index) => {
-          // Get layout classes based on image ID
-          let colSpan = ''
-          let rowSpan = ''
-          let aspectRatio = '1'
-          
-          // Street view with historic tower - large featured
-          if (img.id === 1) {
-            colSpan = 'md:col-span-2 md:row-span-2'
-            aspectRatio = '1'
-          }
-          // Golden Gate Bridge
-          else if (img.id === 2) {
-            colSpan = 'md:col-span-2'
-            aspectRatio = '2/1'
-          }
-          // Children at event - span 2 columns (grouped)
-          else if (img.id === 3) {
-            colSpan = 'md:col-span-2'
-            aspectRatio = '2/1'
-          }
-          // Urban street scene
-          else if (img.id === 4) {
-            colSpan = ''
-            aspectRatio = '1'
-          }
-          // Cherry blossoms - first one, span 2 columns (grouped with id 8)
-          else if (img.id === 5) {
-            colSpan = 'md:col-span-2'
-            aspectRatio = '2/1'
-          }
-          // Traditional Japanese ceremony
-          else if (img.id === 6) {
-            colSpan = ''
-            aspectRatio = '1'
-          }
-          // Subway station
-          else if (img.id === 7) {
-            colSpan = ''
-            aspectRatio = '1'
-          }
-          // Cherry blossoms against sky - second one, grouped with id 5
-          else if (img.id === 8) {
-            colSpan = 'md:col-span-2'
-            aspectRatio = '2/1'
-          }
-          // Ferris wheel
-          else if (img.id === 9) {
-            colSpan = ''
-            aspectRatio = '1'
-          }
-          // Cityscape with Mount Fuji - span 3-4 columns at bottom
-          else if (img.id === 10) {
-            colSpan = 'md:col-span-3 lg:col-span-4'
-            aspectRatio = '4/1'
-          }
-          // Golden temple
-          else if (img.id === 11) {
-            colSpan = 'md:col-span-2'
-            aspectRatio = '2/1'
-          }
-          // Japanese macaque
-          else if (img.id === 12) {
-            colSpan = ''
-            aspectRatio = '1'
-          }
-          // Architectural dome
-          else if (img.id === 13) {
-            colSpan = ''
-            aspectRatio = '1'
-          }
-          
-          return (
-            <motion.div
-              key={img.id}
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: index * 0.05 }}
-              className={`relative overflow-hidden rounded-lg bg-gray-200 cursor-pointer group ${colSpan}`}
-              style={{ aspectRatio }}
-              onClick={() => openModal(img.id)}
-            >
-              <div className="w-full h-full relative overflow-hidden transition-transform duration-300 group-hover:scale-110">
+        {/* Clean Grid */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          {images.map((img, index) => {
+            let colSpan = ''
+            let aspectRatio = '1'
+
+            if (img.id === 1) {
+              colSpan = 'md:col-span-2 md:row-span-2'
+              aspectRatio = '1'
+            } else if (img.id === 2 || img.id === 3 || img.id === 5 || img.id === 8 || img.id === 11) {
+              colSpan = 'md:col-span-2'
+              aspectRatio = '2/1'
+            } else if (img.id === 10) {
+              colSpan = 'md:col-span-3 lg:col-span-4'
+              aspectRatio = '4/1'
+            }
+
+            return (
+              <motion.div
+                key={img.id}
+                initial={{ opacity: 0, scale: 0.98 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: index * 0.03 }}
+                className={`relative overflow-hidden bg-[#111518] cursor-pointer group ${colSpan}`}
+                style={{ aspectRatio }}
+                onClick={() => setSelectedImage(img.id)}
+              >
                 <img
                   src={getAssetPath(img.src)}
                   alt={img.alt}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   loading="lazy"
                 />
-              </div>
-            </motion.div>
-          )
-        })}
+              </motion.div>
+            )
+          })}
+        </div>
       </div>
 
-      {/* Modal */}
+      {/* Clean Lightbox Modal */}
       <AnimatePresence>
         {selectedImage !== null && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center p-8"
-            onClick={closeModal}
+            className="fixed inset-0 z-50 flex items-center justify-center p-6 sm:p-10 bg-black/90 backdrop-blur-sm"
+            onClick={() => setSelectedImage(null)}
           >
-            {/* Dark overlay */}
             <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="absolute inset-0 bg-black/80"
-            />
-
-            {/* Image container - 80% of screen */}
-            <motion.div
-              initial={{ scale: 0.8, opacity: 0 }}
+              initial={{ scale: 0.96, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.8, opacity: 0 }}
-              className="relative z-10 w-[80vw] h-[80vh] flex items-center justify-center"
+              exit={{ scale: 0.96, opacity: 0 }}
+              className="relative z-10 w-[85vw] h-[82vh] flex flex-col items-center justify-center"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="w-full h-full relative rounded-lg overflow-hidden">
+              <div className="w-full flex-1 relative overflow-hidden">
                 <img
                   src={getAssetPath(images.find((img) => img.id === selectedImage)?.src || '')}
                   alt={images.find((img) => img.id === selectedImage)?.alt || ''}
@@ -177,26 +104,17 @@ export default function Photography() {
                 />
               </div>
 
-              {/* Close button */}
-              <button
-                onClick={closeModal}
-                className="absolute top-4 right-4 w-10 h-10 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-white hover:bg-white/30 transition-colors"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="h-6 w-6"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
+              <div className="w-full pt-4 flex items-center justify-between font-mono text-xs text-gray-400">
+                <span>
+                  {images.find((img) => img.id === selectedImage)?.alt}
+                </span>
+                <button
+                  onClick={() => setSelectedImage(null)}
+                  className="text-white hover:text-[#D4FF00] transition-colors"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M6 18L18 6M6 6l12 12"
-                  />
-                </svg>
-              </button>
+                  Close
+                </button>
+              </div>
             </motion.div>
           </motion.div>
         )}
