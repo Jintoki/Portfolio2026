@@ -195,14 +195,14 @@ export default function WorkDetail({
 
   if (!work) {
     return (
-      <main className="min-h-screen flex items-center justify-center bg-[#090B0D] text-white">
+      <main className="min-h-screen flex items-center justify-center bg-base text-white">
         <p className="text-sm font-mono text-gray-400">Case study not found</p>
       </main>
     )
   }
 
   return (
-    <main className="min-h-screen bg-[#090B0D] text-[#ECECEC] pt-28 px-6 sm:px-10 pb-24 max-w-5xl mx-auto">
+    <main className="min-h-screen bg-base text-[#ECECEC] pt-28 px-6 sm:px-10 pb-24 max-w-5xl mx-auto">
       <BackButton />
 
       {/* Clean Editorial Header */}

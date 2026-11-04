@@ -46,7 +46,7 @@ const workItems = [
 
 export default function PastWork() {
   return (
-    <main className="min-h-screen bg-[#090B0D] text-[#ECECEC] pt-28 pb-24">
+    <main className="min-h-screen bg-base text-[#ECECEC] pt-28 pb-24">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-16">
         {/* Clean Editorial Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">
@@ -86,10 +86,10 @@ export default function PastWork() {
                   {/* Center Narrative (5 cols) */}
                   <div className="lg:col-span-5 space-y-3">
                     <div className="flex items-start justify-between gap-3">
-                      <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white group-hover:text-[#D4FF00] transition-colors leading-snug">
+                      <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white group-hover:text-accent transition-colors leading-snug">
                         {item.title}
                       </h2>
-                      <ArrowUpRight className="w-5 h-5 text-gray-500 group-hover:text-[#D4FF00] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0 mt-1" />
+                      <ArrowUpRight className="w-5 h-5 text-gray-500 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0 mt-1" />
                     </div>
 
                     <p className="text-sm sm:text-base text-gray-400 font-light leading-relaxed">
@@ -110,7 +110,7 @@ export default function PastWork() {
 
                   {/* Right Visual Preview (4 cols) */}
                   <div className="lg:col-span-4">
-                    <div className="border border-white/10 bg-[#111518] aspect-[16/10] overflow-hidden relative group-hover:border-white/30 transition-all">
+                    <div className="border border-white/10 bg-surface aspect-[16/10] overflow-hidden relative group-hover:border-white/30 transition-all">
                       <img
                         src={getAssetPath(item.banner)}
                         alt={item.title}

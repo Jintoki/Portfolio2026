@@ -24,7 +24,7 @@ export default function Photography() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null)
 
   return (
-    <main className="min-h-screen bg-[#090B0D] text-[#ECECEC] pt-28 pb-24">
+    <main className="min-h-screen bg-base text-[#ECECEC] pt-28 pb-24">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-14">
         {/* Clean Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">
@@ -63,7 +63,7 @@ export default function Photography() {
                 initial={{ opacity: 0, scale: 0.98 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: index * 0.03 }}
-                className={`relative overflow-hidden bg-[#111518] cursor-pointer group ${colSpan}`}
+                className={`relative overflow-hidden bg-surface cursor-pointer group ${colSpan}`}
                 style={{ aspectRatio }}
                 onClick={() => setSelectedImage(img.id)}
               >
@@ -110,7 +110,7 @@ export default function Photography() {
                 </span>
                 <button
                   onClick={() => setSelectedImage(null)}
-                  className="text-white hover:text-[#D4FF00] transition-colors"
+                  className="text-white hover:text-accent transition-colors"
                 >
                   Close
                 </button>

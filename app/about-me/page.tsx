@@ -77,7 +77,7 @@ export default function AboutMe() {
   const [showPdfPreview, setShowPdfPreview] = useState(false)
 
   return (
-    <main className="min-h-screen bg-[#090B0D] text-[#ECECEC] pt-28 pb-24">
+    <main className="min-h-screen bg-base text-[#ECECEC] pt-28 pb-24">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-24">
         {/* Clean Editorial Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">
@@ -101,7 +101,7 @@ export default function AboutMe() {
             animate={{ opacity: 1, y: 0 }}
             className="lg:col-span-5 space-y-6"
           >
-            <div className="w-full h-[500px] overflow-hidden border border-white/10 bg-[#111518]">
+            <div className="w-full h-[500px] overflow-hidden border border-white/10 bg-surface">
               <img
                 src={getAssetPath('/profile-picture.png')}
                 alt="Andrew Cen"
@@ -163,7 +163,7 @@ export default function AboutMe() {
               <a
                 href={getAssetPath('/resume.pdf')}
                 download
-                className="px-5 py-3 bg-white text-black font-medium uppercase tracking-wider hover:bg-[#D4FF00] transition-colors inline-flex items-center gap-2"
+                className="px-5 py-3 bg-white text-black font-medium uppercase tracking-wider hover:bg-accent transition-colors inline-flex items-center gap-2"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Download Resume</span>

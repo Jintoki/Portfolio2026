@@ -9,10 +9,10 @@ export default function WhiteLabelAiMockup() {
   return (
     <div className="border border-white/10 bg-[#0D1014] rounded-sm overflow-hidden">
       {/* Top Sanitized Chrome Bar */}
-      <div className="px-5 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4 bg-[#090B0D]">
+      <div className="px-5 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4 bg-base">
         <div className="flex items-center gap-3">
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/[0.04] border border-white/10 text-[11px] font-mono text-gray-300">
-            <EyeOff className="w-3 h-3 text-[#D4FF00]" />
+            <EyeOff className="w-3 h-3 text-accent" />
             DE-IDENTIFIED MOCKUP
           </span>
           <span className="text-xs text-gray-500 font-mono">
@@ -60,7 +60,7 @@ export default function WhiteLabelAiMockup() {
         {activeView === 'workspace' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Left Sidebar — Scrubbed Navigation & Context */}
-            <div className="lg:col-span-3 border border-white/10 bg-[#090B0D] p-4 space-y-5">
+            <div className="lg:col-span-3 border border-white/10 bg-base p-4 space-y-5">
               <div className="space-y-1">
                 <div className="text-[10px] font-mono uppercase tracking-wider text-gray-500">
                   MODULE // [REDACTED]
@@ -95,11 +95,11 @@ export default function WhiteLabelAiMockup() {
             </div>
 
             {/* Center — Sanitized AI Interaction Surface */}
-            <div className="lg:col-span-9 border border-white/10 bg-[#090B0D] p-6 space-y-6 flex flex-col justify-between">
+            <div className="lg:col-span-9 border border-white/10 bg-base p-6 space-y-6 flex flex-col justify-between">
               <div className="space-y-5">
                 <div className="flex items-center justify-between border-b border-white/10 pb-4">
                   <div className="flex items-center gap-2.5">
-                    <Sparkles className="w-4 h-4 text-[#D4FF00]" />
+                    <Sparkles className="w-4 h-4 text-accent" />
                     <span className="text-sm font-medium text-white">
                       Synthesized Case Brief &amp; Recommended Action
                     </span>
@@ -153,7 +153,7 @@ export default function WhiteLabelAiMockup() {
                 <div className="flex items-center gap-2">
                   <button
                     onClick={() => setActiveView('review')}
-                    className="px-4 py-2 bg-white text-black text-xs font-mono font-medium hover:bg-[#D4FF00] transition-colors"
+                    className="px-4 py-2 bg-white text-black text-xs font-mono font-medium hover:bg-accent transition-colors"
                   >
                     Inspect Staged Action &rarr;
                   </button>
@@ -164,7 +164,7 @@ export default function WhiteLabelAiMockup() {
         )}
 
         {activeView === 'review' && (
-          <div className="border border-white/10 bg-[#090B0D] p-6 sm:p-8 space-y-6">
+          <div className="border border-white/10 bg-base p-6 sm:p-8 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
               <div className="space-y-1">
                 <div className="text-[10px] font-mono uppercase tracking-widest text-amber-400">
@@ -186,8 +186,8 @@ export default function WhiteLabelAiMockup() {
                   Status: Pending Manual Triage &bull; Tier 2 Queue
                 </div>
               </div>
-              <div className="p-4 border border-[#D4FF00]/40 bg-[#D4FF00]/[0.03] space-y-2">
-                <div className="text-[#D4FF00]">AI PROPOSED UPDATE</div>
+              <div className="p-4 border border-accent/40 bg-accent/[0.03] space-y-2">
+                <div className="text-accent">AI PROPOSED UPDATE</div>
                 <div className="text-sm text-white font-sans">
                   Status: Validated &bull; Route to Automated Settlement
                 </div>
@@ -203,7 +203,7 @@ export default function WhiteLabelAiMockup() {
               </button>
               <button
                 onClick={() => setActiveView('context')}
-                className="px-5 py-2 bg-[#D4FF00] text-black text-xs font-mono font-semibold hover:bg-white transition-colors inline-flex items-center gap-1.5"
+                className="px-5 py-2 bg-accent text-black text-xs font-mono font-semibold hover:bg-white transition-colors inline-flex items-center gap-1.5"
               >
                 <Check className="w-3.5 h-3.5" /> Confirm &amp; Log Audit Trail
               </button>
@@ -212,7 +212,7 @@ export default function WhiteLabelAiMockup() {
         )}
 
         {activeView === 'context' && (
-          <div className="border border-white/10 bg-[#090B0D] p-6 sm:p-8 space-y-6">
+          <div className="border border-white/10 bg-base p-6 sm:p-8 space-y-6">
             <div className="flex items-center justify-between border-b border-white/10 pb-4">
               <div className="space-y-1">
                 <div className="text-[10px] font-mono uppercase tracking-widest text-gray-400">
@@ -228,7 +228,7 @@ export default function WhiteLabelAiMockup() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="space-y-3">
                 <div className="p-4 border border-white/15 bg-white/[0.03] space-y-1">
-                  <div className="text-[10px] font-mono text-[#D4FF00]">CITATION [01]</div>
+                  <div className="text-[10px] font-mono text-accent">CITATION [01]</div>
                   <p className="text-xs text-gray-200 leading-relaxed">
                     &ldquo;Standard operating threshold requires dual verification when variance exceeds the defined tolerance band.&rdquo;
                   </p>
@@ -246,7 +246,7 @@ export default function WhiteLabelAiMockup() {
                 <div className="space-y-2 py-6">
                   <div className="h-2 w-3/4 bg-white/10" />
                   <div className="h-2 w-full bg-white/10" />
-                  <div className="p-2 border border-[#D4FF00]/60 bg-[#D4FF00]/10 text-[#D4FF00] text-[11px]">
+                  <div className="p-2 border border-accent/60 bg-accent/10 text-accent text-[11px]">
                     Highlighted Clause 4.2 &mdash; Verified Ground Truth
                   </div>
                   <div className="h-2 w-5/6 bg-white/10" />

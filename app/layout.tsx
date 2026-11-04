@@ -2,7 +2,6 @@ import type { Metadata } from 'next'
 import './globals.css'
 import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
-import PreviewPauseWrapper from '@/components/PreviewPauseWrapper'
 
 export const metadata: Metadata = {
   title: 'Andrew Cen — Product Designer (Systems & AI)',
@@ -16,12 +15,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="bg-[#090B0D] text-[#ECECEC] antialiased selection:bg-[#D4FF00] selection:text-black" suppressHydrationWarning>
-        <PreviewPauseWrapper>
-          <Navigation />
-          {children}
-          <Footer />
-        </PreviewPauseWrapper>
+      <body className="bg-base text-[#ECECEC] antialiased selection:bg-accent selection:text-black" suppressHydrationWarning>
+        <Navigation />
+        {children}
+        <Footer />
       </body>
     </html>
   )

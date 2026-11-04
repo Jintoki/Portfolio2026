@@ -14,12 +14,12 @@ export default function Navigation() {
   const pathname = usePathname()
 
   return (
-    <header className="fixed top-0 right-0 left-0 z-50 bg-[#090B0D] border-b border-white/[0.08]">
+    <header className="fixed top-0 right-0 left-0 z-50 bg-base border-b border-white/[0.08]">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 h-16 flex items-center justify-between">
         {/* Left: Minimalist Identity */}
         <Link
           href="/"
-          className="text-sm font-medium tracking-tight text-white hover:text-[#D4FF00] transition-colors"
+          className="text-sm font-medium tracking-tight text-white hover:text-accent transition-colors"
         >
           Andrew Cen
         </Link>

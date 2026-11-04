@@ -70,7 +70,7 @@ const experienceList = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#090B0D] text-[#ECECEC] pt-24 pb-20 font-sans">
+    <main className="min-h-screen bg-base text-[#ECECEC] pt-24 pb-20 font-sans">
       <div className="max-w-6xl mx-auto px-6 sm:px-10">
         {/* ================= HERO / EDITORIAL MASTHEAD ================= */}
         <section className="pt-12 pb-24 border-b border-white/10 space-y-12">
@@ -81,7 +81,7 @@ export default function Home() {
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.05]">
               Making complex systems and{' '}
-              <span className="text-[#D4FF00]">in-house AI</span> feel approachable.
+              <span className="text-accent">in-house AI</span> feel approachable.
             </h1>
           </div>
 
@@ -96,7 +96,7 @@ export default function Home() {
             <div className="lg:col-span-5 flex flex-wrap lg:justify-end gap-3 pt-1">
               <Link
                 href="/past-work"
-                className="px-5 py-3 bg-white text-black text-xs font-mono uppercase tracking-wider font-medium hover:bg-[#D4FF00] transition-colors inline-flex items-center gap-2"
+                className="px-5 py-3 bg-white text-black text-xs font-mono uppercase tracking-wider font-medium hover:bg-accent transition-colors inline-flex items-center gap-2"
               >
                 <span>Selected Work</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -145,7 +145,7 @@ export default function Home() {
                   {/* Title & Summary */}
                   <div className="lg:col-span-6 space-y-3">
                     <div className="flex items-baseline justify-between gap-4">
-                      <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white group-hover:text-[#D4FF00] transition-colors">
+                      <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white group-hover:text-accent transition-colors">
                         {work.title}
                       </h3>
                     </div>
@@ -167,7 +167,7 @@ export default function Home() {
                   {/* Context & Arrow */}
                   <div className="lg:col-span-3 flex lg:justify-end items-center gap-2 font-mono text-xs text-gray-400">
                     <span>{work.context}</span>
-                    <ArrowUpRight className="w-4 h-4 text-gray-600 group-hover:text-[#D4FF00] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                    <ArrowUpRight className="w-4 h-4 text-gray-600 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </div>
                 </div>
               </Link>
