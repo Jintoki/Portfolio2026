@@ -7,9 +7,9 @@
  --background-rgb: 9, 17, 18;
 
  /* Brand palette (space-separated RGB so Tailwind opacity modifiers work) */
- --accent: 212 255 0;
- --base: 9 11 13;
- --surface: 17 21 24;
+ --accent: 110 200 150;
+ --base: 8 15 12;
+ --surface: 14 23 19;
 }
 
 body {

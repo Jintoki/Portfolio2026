@@ -56,7 +56,7 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-gray-600">
           <span>&copy; {new Date().getFullYear()} Andrew Cen</span>
-          <span>MASc Systems Design Engineering &bull; University of Waterloo</span>
+          <span>Product Designer &bull; Toronto, ON</span>
         </div>
       </div>
     </footer>

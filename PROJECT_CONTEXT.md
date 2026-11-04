@@ -17,7 +17,7 @@
 - **Positioning:** Product Designer (UX/UI & UXR) specializing in complex systems under real constraints and in-house AI products.
 
 ## 2. Active Design System: Minimalist Spatial Editorial
-- **Palette:** Deep carbon `#090B0D` background, crisp off-white `#ECECEC` primary text, muted gray `#9CA3AF` body, subtle `border-white/10` hairlines, and sparse `#D4FF00` micro-accents.
+- **Palette:** Deep forest-black background (`--base` 8 15 12), crisp off-white `#ECECEC` primary text, muted gray `#9CA3AF` body, subtle `border-white/10` hairlines, and sparse forest-green accent (`--accent` 110 200 150, defined in app/globals.css).
 - **Anti-Noise Rules:**
   - Generous negative space and calm typographic hierarchy.
   - No bracketed code jargon (`[01 // ...]`), excessive pill badges, or heavy nested boxes.

@@ -223,36 +223,12 @@ export default function AboutMe() {
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-6 space-y-8">
             <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
-              Education &amp; Recognition
+              Education
             </h2>
 
-            <div className="space-y-6">
-              <div>
-                <div className="text-base font-medium text-white">
-                  Master of Systems Design Engineering (MASc)
-                </div>
-                <div className="text-sm text-gray-400 mt-0.5">
-                  University of Waterloo
-                </div>
-              </div>
-
-              <div>
-                <div className="text-base font-medium text-white">
-                  Bachelor of Arts — Speech Communication (BA)
-                </div>
-                <div className="text-sm text-gray-400 mt-0.5">
-                  University of Waterloo
-                </div>
-              </div>
-
-              <div className="pt-4 border-t border-white/10">
-                <div className="text-xs font-mono uppercase tracking-wider text-gray-500 mb-2">
-                  Hackathons
-                </div>
-                <p className="text-sm text-gray-300">
-                  AI for Good 2019 (1st Place) &bull; HackHarvard 2019 &bull; Hack the Six 2019 &bull; Hack the Valley 2019
-                </p>
-              </div>
+            <div className="space-y-2 text-sm text-gray-300">
+              <p>MASc, Systems Design Engineering &mdash; University of Waterloo</p>
+              <p>BA, Speech Communication &mdash; University of Waterloo</p>
             </div>
           </div>
 

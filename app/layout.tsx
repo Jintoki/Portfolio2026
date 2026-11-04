@@ -5,7 +5,7 @@ import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
   title: 'Andrew Cen — Product Designer (Systems & AI)',
-  description: 'Toronto-based Product Designer (MASc Systems Design Engineering, UWaterloo) specializing in AI in-house products, complex financial systems, and scalable design architecture.',
+  description: 'Toronto-based Product Designer specializing in in-house AI products, complex financial systems, and scalable design architecture.',
 }
 
 export default function RootLayout({

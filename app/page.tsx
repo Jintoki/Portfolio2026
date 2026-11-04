@@ -88,8 +88,8 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 pt-4 items-start">
             <div className="lg:col-span-7 space-y-4 text-base sm:text-lg text-gray-300 font-light leading-relaxed">
               <p>
-                I’m Andrew Cen, a Toronto-based product designer with a Master’s in{' '}
-                <span className="text-white font-normal">Systems Design Engineering</span> from the University of Waterloo. I focus on how complex systems behave under real constraints—and how to design clear, trustworthy interfaces for high-density workflows and non-deterministic AI products.
+                I’m Andrew Cen, a Toronto-based product designer building{' '}
+                <span className="text-white font-normal">in-house AI tools</span> for investment banking and private equity teams, after several years designing high-density trading and analytics platforms. I focus on how complex systems behave under real constraints—and how to design clear, trustworthy interfaces for them.
               </p>
             </div>
 
