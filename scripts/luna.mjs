@@ -2,7 +2,7 @@
 /**
  * LUNA — Automated Context Checkpoint & Handoff Agent
  * Usage:
- *   npm run luna            -> Snapshots current git state + project memory into PROJECT_CONTEXT.md & public/PROJECT_CONTEXT.txt
+ *   npm run luna            -> Snapshots current git state + project memory into PROJECT_CONTEXT.md
  *   npm run luna -- "note"  -> Appends a custom active task note to the checkpoint
  */
 
@@ -29,7 +29,7 @@ const gitStatus = runGit('git status -s')
 const markdownContent = `# 🌙 LUNA — PROJECT CONTEXT & MEMORY CHECKPOINT (\`Portfolio2026\`)
 
 > **Luna Agent Protocol:**
-> - **Trigger ("Run Luna" / "Luna checkpoint"):** Updates this file + \`/public/PROJECT_CONTEXT.txt\`, commits all changes to Git, and prepares for chat reset.
+> - **Trigger ("Run Luna" / "Luna checkpoint"):** Updates this file, commits all changes to Git, and prepares for chat reset.
 > - **Wake ("Luna wake" / "Read PROJECT_CONTEXT.md"):** Immediately loads this file in a fresh chat to resume work at 0 tokens / 0 lag.
 
 - **Last Checkpoint:** \`${timestamp}\`
@@ -39,7 +39,7 @@ const markdownContent = `# 🌙 LUNA — PROJECT CONTEXT & MEMORY CHECKPOINT (\`
 ---
 
 ## 1. Owner & Identity
-- **Name:** Andrew Cen (\`Jin.Lan.Cen@gmail.com\` | \`linkedin.com/in/anjlcen\` | Toronto, ON | \`416.832.3897\`)
+- **Name:** Andrew Cen (\`Jin.Lan.Cen@gmail.com\` | \`linkedin.com/in/anjlcen\` | Toronto, ON)
 - **Education:** MASc in Systems Design Engineering & BA in Speech Communication — University of Waterloo
 - **Recognition:** 1st Place — AI for Good Hackathon (2019), HackHarvard, Hack the Six, Hack the Valley
 - **Positioning:** Product Designer (UX/UI & UXR) specializing in complex systems under real constraints and in-house AI products.
@@ -53,7 +53,7 @@ const markdownContent = `# 🌙 LUNA — PROJECT CONTEXT & MEMORY CHECKPOINT (\`
 
 ## 3. Case Studies (\`/app/past-work/[id]/page.tsx\`)
 1. **\`in-house-ai-products\` — Enterprise AI Workspace & Decision Support (Current Focus):**
-   - **Confidentiality Rule:** Strictly de-identified / white-labeled. Never mention the financial institution's name (RBC) or proprietary internal labels anywhere in code, copy, or metadata.
+   - **Confidentiality Rule:** Strictly de-identified / white-labeled. The employer (RBC Capital Markets) may be named in the Experience list, but the product, its internal names and its UI stay anonymous: never use proprietary internal labels anywhere in code, copy, or metadata.
    - **Interactive Component:** \`components/WhiteLabelAiMockup.tsx\` renders a removed-label UI schematic (\`01. AI Workspace\`, \`02. Verification Gate\`, \`03. Source Grounding\`).
 2. **\`ecommerce-redesign\` — E-Brokerage Platform Redesign (Questrade Pro):**
    - Preserves all original tabs (\`Interaction\`, \`User Interface\`, \`Design Organization\`), videos (\`qpro-hero-1920.webm\`, \`Widget_Management1.mp4\`, \`Gridster2.mp4\`, \`widget-layers.mp4\`, \`infinite-canvas.mp4\`), and system diagrams.
@@ -72,6 +72,5 @@ ${gitStatus || 'Clean working tree'}
 `
 
 fs.writeFileSync(path.join(rootDir, 'PROJECT_CONTEXT.md'), markdownContent, 'utf-8')
-fs.writeFileSync(path.join(rootDir, 'public', 'PROJECT_CONTEXT.txt'), markdownContent, 'utf-8')
 
-console.log('🌙 Luna: Context checkpoint written to /PROJECT_CONTEXT.md and /public/PROJECT_CONTEXT.txt')
+console.log('🌙 Luna: Context checkpoint written to /PROJECT_CONTEXT.md')

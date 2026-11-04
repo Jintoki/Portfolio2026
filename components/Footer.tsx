@@ -43,14 +43,6 @@ export default function Footer() {
               <span>Resume PDF</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
-            <a
-              href={getAssetPath('/PROJECT_CONTEXT.txt')}
-              download="PROJECT_CONTEXT.txt"
-              className="hover:text-white transition-colors inline-flex items-center gap-1"
-            >
-              <span>Context Snapshot (.txt)</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
           </div>
         </div>
 
