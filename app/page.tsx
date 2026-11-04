@@ -2,7 +2,6 @@
 
 import React from 'react'
 import Link from 'next/link'
-import { motion } from 'framer-motion'
 import { ArrowUpRight, Download } from 'lucide-react'
 import { getAssetPath } from '@/utils/assetPath'
 
@@ -76,32 +75,17 @@ export default function Home() {
         {/* ================= HERO / EDITORIAL MASTHEAD ================= */}
         <section className="pt-12 pb-24 border-b border-white/10 space-y-12">
           <div className="space-y-6 max-w-4xl">
-            <motion.p
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4 }}
-              className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400"
-            >
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400">
               Product Designer &bull; Systems &amp; In-House AI &bull; Toronto
-            </motion.p>
+            </p>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.05 }}
-              className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.05]"
-            >
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.05]">
               Making complex systems and{' '}
               <span className="text-[#D4FF00]">in-house AI</span> feel approachable.
-            </motion.h1>
+            </h1>
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.12 }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-10 pt-4 items-start"
-          >
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 pt-4 items-start">
             <div className="lg:col-span-7 space-y-4 text-base sm:text-lg text-gray-300 font-light leading-relaxed">
               <p>
                 I’m Andrew Cen, a Toronto-based product designer with a Master’s in{' '}
@@ -126,7 +110,7 @@ export default function Home() {
                 <span>Resume</span>
               </a>
             </div>
-          </motion.div>
+          </div>
         </section>
 
         {/* ================= SELECTED WORK ================= */}
