@@ -12,7 +12,7 @@ const selectedWorks = [
     href: '/past-work/in-house-ai-products/',
     title: 'Enterprise AI Workspace & Decision Support',
     context: 'Major Financial Institution (De-Identified)',
-    year: '2025 – Present',
+    year: '2026 – Present',
     summary:
       'Designing in-house AI workflows for regulated enterprise operations. Focused on source grounding, human-in-the-loop verification gates, and turning probabilistic model outputs into clear, auditable decisions.',
     tags: ['In-House AI', 'Human-in-the-Loop', 'Enterprise Systems'],
@@ -23,7 +23,7 @@ const selectedWorks = [
     href: '/past-work/ecommerce-redesign/',
     title: 'E-Brokerage Platform Redesign',
     context: 'Questrade Pro',
-    year: '2024 – 2025',
+    year: '2024 – 2026',
     summary:
       'Reimagining professional desktop and web trading through a multi-layer snapping workspace, infinite canvas, high-frequency Time & Sales analytics, and a modular Figma master-component architecture.',
     tags: ['Trading Platform', 'Complex Systems', 'Design Architecture'],
@@ -43,9 +43,15 @@ const selectedWorks = [
 
 const experienceList = [
   {
-    period: '2024 — Present',
-    role: 'Product Designer — AI & Complex Systems',
-    company: 'Enterprise Financial Platforms',
+    period: '2026 — Present',
+    role: 'Senior Product Designer (UX)',
+    company: 'RBC Capital Markets',
+    location: 'Toronto',
+  },
+  {
+    period: '2024 — 2026',
+    role: 'Product Designer (UX/UI)',
+    company: 'Questrade',
     location: 'Toronto',
   },
   {

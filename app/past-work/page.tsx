@@ -11,7 +11,7 @@ const workItems = [
     id: 'in-house-ai-products',
     title: 'Enterprise AI Workspace & Decision Support',
     company: 'Major Financial Institution (De-Identified)',
-    year: '2025 – Present',
+    year: '2026 – Present',
     status: 'White-Labeled Case Study',
     description:
       'Designing an internal AI-assisted product for regulated enterprise workflows. Built with removed-label mockups to showcase human-in-the-loop verification, source grounding, and decision support without exposing proprietary identifiers.',
@@ -23,7 +23,7 @@ const workItems = [
     id: 'ecommerce-redesign',
     title: 'E-Brokerage Platform Redesign',
     company: 'Questrade Pro',
-    year: '2024 – 2025',
+    year: '2024 – 2026',
     status: 'Shipped / Open Beta',
     description:
       'A next-generation trading platform reimagining professional multi-workspace trading, high-frequency Time & Sales analytics, and federated Figma component architecture.',

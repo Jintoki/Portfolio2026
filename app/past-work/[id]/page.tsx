@@ -14,8 +14,8 @@ const workData: Record<string, any> = {
       'Designing an in-house AI-assisted workflow product within a regulated enterprise environment. To respect confidentiality, all institutional identifiers, proprietary terminology, and domain labels have been removed or abstracted in the mockups below.',
     journey:
       'In high-consequence enterprise environments, introducing generative and assistive AI requires more than a chat interface. Operators work under strict compliance, auditability, and time constraints. My focus on this initiative centers on structuring complex context, surfacing verifiable source attribution, and designing human-in-the-loop checkpoints that fit naturally into existing operational mental models.',
-    role: 'Product Designer — In-House AI Systems',
-    duration: '2025 – Present',
+    role: 'Senior Product Designer (UX)',
+    duration: '2026 – Present',
     team: 'Cross-functional Product, Engineering & Domain Subject Matter Experts',
     isDeIdentified: true,
     hasTabs: false,
@@ -55,7 +55,7 @@ const workData: Record<string, any> = {
     journey:
       "Questrade's next-generation online brokerage platform, designing core interaction systems, data-dense interfaces, and user-driven features for active traders. My work focused on balancing performance constraints, technical feasibility, and evolving user needs—while collaborating closely with product, engineering, and design systems partners.",
     role: 'Product Designer',
-    duration: '1 year and 9 months',
+    duration: 'Jun 2024 – Feb 2026',
     team: '5 designers, 5 developer teams, 2 product managers',
     hasTabs: true,
     tabs: {
