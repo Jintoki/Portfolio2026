@@ -70,7 +70,7 @@ const experienceList = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-base text-[#ECECEC] pt-24 pb-20 font-sans">
+    <main className="min-h-screen bg-canvas text-[#ECECEC] pt-24 pb-20 font-sans">
       <div className="max-w-6xl mx-auto px-6 sm:px-10">
         {/* ================= HERO / EDITORIAL MASTHEAD ================= */}
         <section className="pt-12 pb-24 border-b border-white/10 space-y-12">

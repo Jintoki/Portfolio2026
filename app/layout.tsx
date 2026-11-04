@@ -15,7 +15,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="bg-base text-[#ECECEC] antialiased selection:bg-accent selection:text-black" suppressHydrationWarning>
+      <body className="bg-canvas text-[#ECECEC] antialiased selection:bg-accent selection:text-black" suppressHydrationWarning>
         <Navigation />
         {children}
         <Footer />

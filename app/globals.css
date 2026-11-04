@@ -8,7 +8,7 @@
 
  /* Brand palette (space-separated RGB so Tailwind opacity modifiers work) */
  --accent: 110 200 150;
- --base: 8 15 12;
+ --canvas: 8 15 12;
  --surface: 14 23 19;
 }
 

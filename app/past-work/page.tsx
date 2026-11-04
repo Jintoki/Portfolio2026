@@ -46,7 +46,7 @@ const workItems = [
 
 export default function PastWork() {
   return (
-    <main className="min-h-screen bg-base text-[#ECECEC] pt-28 pb-24">
+    <main className="min-h-screen bg-canvas text-[#ECECEC] pt-28 pb-24">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-16">
         {/* Clean Editorial Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">

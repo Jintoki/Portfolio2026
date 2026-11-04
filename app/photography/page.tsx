@@ -24,7 +24,7 @@ export default function Photography() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null)
 
   return (
-    <main className="min-h-screen bg-base text-[#ECECEC] pt-28 pb-24">
+    <main className="min-h-screen bg-canvas text-[#ECECEC] pt-28 pb-24">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-14">
         {/* Clean Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">

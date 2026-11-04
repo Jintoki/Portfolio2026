@@ -7,10 +7,22 @@ import { getAssetPath } from '@/utils/assetPath'
 
 const careerHistory = [
   {
+    role: 'Senior Product Designer (UX)',
+    company: 'RBC Capital Markets',
+    location: 'Toronto',
+    period: 'Mar 2026 – Current',
+    bullets: [
+      'Design in-house AI applications for investment banking and private equity teams, including research analyst and related personas, as part of a small team of two designers and three developers.',
+      'Designed document processing and natural-language querying experiences with source-grounded answers, so bankers can verify what the AI tells them.',
+      'Designed file upload and storage within an internal platform that works like Google Drive, so multiple teams can store and find documents in one ecosystem.',
+      'Designed seller reports processing and several other applications that run on the same platform.',
+    ],
+  },
+  {
     role: 'Product Designer (UX/UI)',
     company: 'Questrade',
     location: 'Hybrid • Toronto',
-    period: 'Jun 2024 – Current',
+    period: 'Jun 2024 – Feb 2026',
     bullets: [
       'Led end-to-end design of Questrade Pro features, delivering core platform experiences from concept through launch, including global shell, multi-workspace experience, trade flow analytics, and platform notifications.',
       'Designed and validated complex analytical widgets and system interactions, such as symbol selector, notifications system, and workspace/widget management.',
@@ -77,7 +89,7 @@ export default function AboutMe() {
   const [showPdfPreview, setShowPdfPreview] = useState(false)
 
   return (
-    <main className="min-h-screen bg-base text-[#ECECEC] pt-28 pb-24">
+    <main className="min-h-screen bg-canvas text-[#ECECEC] pt-28 pb-24">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-24">
         {/* Clean Editorial Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">

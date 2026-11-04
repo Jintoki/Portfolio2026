@@ -11,7 +11,7 @@ module.exports = {
       // whole palette can be changed in one place.
       colors: {
         accent: 'rgb(var(--accent) / <alpha-value>)',
-        base: 'rgb(var(--base) / <alpha-value>)',
+        canvas: 'rgb(var(--canvas) / <alpha-value>)',
         surface: 'rgb(var(--surface) / <alpha-value>)',
       },
     },

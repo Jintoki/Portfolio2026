@@ -6,7 +6,7 @@ import { getAssetPath } from '@/utils/assetPath'
 
 export default function Footer() {
   return (
-    <footer className="bg-base border-t border-white/[0.08] text-[#ECECEC] py-16">
+    <footer className="bg-canvas border-t border-white/[0.08] text-[#ECECEC] py-16">
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div className="space-y-2">

@@ -9,7 +9,7 @@ export default function WhiteLabelAiMockup() {
   return (
     <div className="border border-white/10 bg-[#0D1014] rounded-sm overflow-hidden">
       {/* Top Sanitized Chrome Bar */}
-      <div className="px-5 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4 bg-base">
+      <div className="px-5 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4 bg-canvas">
         <div className="flex items-center gap-3">
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/[0.04] border border-white/10 text-[11px] font-mono text-gray-300">
             <EyeOff className="w-3 h-3 text-accent" />
@@ -60,7 +60,7 @@ export default function WhiteLabelAiMockup() {
         {activeView === 'workspace' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Left Sidebar — Scrubbed Navigation & Context */}
-            <div className="lg:col-span-3 border border-white/10 bg-base p-4 space-y-5">
+            <div className="lg:col-span-3 border border-white/10 bg-canvas p-4 space-y-5">
               <div className="space-y-1">
                 <div className="text-[10px] font-mono uppercase tracking-wider text-gray-500">
                   MODULE // [REDACTED]
@@ -95,7 +95,7 @@ export default function WhiteLabelAiMockup() {
             </div>
 
             {/* Center — Sanitized AI Interaction Surface */}
-            <div className="lg:col-span-9 border border-white/10 bg-base p-6 space-y-6 flex flex-col justify-between">
+            <div className="lg:col-span-9 border border-white/10 bg-canvas p-6 space-y-6 flex flex-col justify-between">
               <div className="space-y-5">
                 <div className="flex items-center justify-between border-b border-white/10 pb-4">
                   <div className="flex items-center gap-2.5">
@@ -164,7 +164,7 @@ export default function WhiteLabelAiMockup() {
         )}
 
         {activeView === 'review' && (
-          <div className="border border-white/10 bg-base p-6 sm:p-8 space-y-6">
+          <div className="border border-white/10 bg-canvas p-6 sm:p-8 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
               <div className="space-y-1">
                 <div className="text-[10px] font-mono uppercase tracking-widest text-amber-400">
@@ -212,7 +212,7 @@ export default function WhiteLabelAiMockup() {
         )}
 
         {activeView === 'context' && (
-          <div className="border border-white/10 bg-base p-6 sm:p-8 space-y-6">
+          <div className="border border-white/10 bg-canvas p-6 sm:p-8 space-y-6">
             <div className="flex items-center justify-between border-b border-white/10 pb-4">
               <div className="space-y-1">
                 <div className="text-[10px] font-mono uppercase tracking-widest text-gray-400">
