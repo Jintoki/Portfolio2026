@@ -83,12 +83,14 @@ export default function Home() {
         <section className="pt-12 pb-24 border-b border-white/10 space-y-12">
           <div className="space-y-6 max-w-4xl">
             <p className="text-xs uppercase tracking-[0.2em] text-gray-400">
-              Product Designer &bull; Systems &amp; In-House AI &bull; Toronto
+              <span className="whitespace-nowrap">Product Designer</span> &bull;{' '}
+              <span className="whitespace-nowrap">Systems &amp; In-House AI</span> &bull;{' '}
+              <span className="whitespace-nowrap">Toronto</span>
             </p>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.05]">
               Making complex systems and{' '}
-              <span className="text-accent">in-house AI</span> feel approachable.
+              <span className="text-accent whitespace-nowrap">in-house AI</span> feel approachable.
             </h1>
           </div>
 

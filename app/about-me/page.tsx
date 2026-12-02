@@ -15,7 +15,8 @@ const careerHistory = [
       'Design in-house AI applications for investment banking and private equity teams, including research analyst and related personas, as part of a small team of two designers and three developers.',
       'Designed document processing and natural-language querying experiences with source-grounded answers, so bankers can verify what the AI tells them.',
       'Designed file upload and storage within an internal platform that works like Google Drive, so multiple teams can store and find documents in one ecosystem.',
-      'Designed seller reports processing and several other applications that run on the same platform.',
+      'Designed seller reports processing, an AI-powered application that parses reports and generates structured data for the backend, so it flows straight into other user workflows with no manual mapping.',
+      'Contributed to several other applications on the same platform.',
     ],
   },
   {

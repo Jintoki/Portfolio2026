@@ -25,7 +25,7 @@ export default function Navigation() {
         </Link>
 
         {/* Right: Clean Navigation Links */}
-        <nav className="flex items-center gap-6 sm:gap-8">
+        <nav className="flex items-center gap-5 sm:gap-8">
           {navItems.map((item) => {
             const isActive =
               item.path === '/'
@@ -36,7 +36,9 @@ export default function Navigation() {
               <Link
                 key={item.path}
                 href={item.path}
-                className={`text-xs tracking-wide transition-colors ${
+                className={`text-xs tracking-wide transition-colors py-2 ${
+                  item.path === '/' ? 'hidden sm:inline' : ''
+                } ${
                   isActive
                     ? 'text-white font-medium'
                     : 'text-gray-400 hover:text-white'
