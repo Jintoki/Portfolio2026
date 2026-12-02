@@ -159,16 +159,11 @@ export default function AboutMe() {
           >
             <div className="space-y-5 text-base sm:text-lg text-gray-300 font-light leading-relaxed">
               <p>
-                I’m a product designer based in the Toronto area. I focus on UX/UI and spend most of my time thinking about how systems work, how people use them under real constraints, and how to make complex things—including in-house AI products and financial workspaces—feel approachable.
+                I’m a product designer based in Toronto, designing in-house AI applications for investment banking and private equity teams. I focus on UX/UI and spend most of my time thinking about how systems work, how people use them under real constraints, and how to make complex things feel approachable.
               </p>
               <p>
-                Outside of work, I love to cook. I tend to apply design thinking to just about everything I do—recipes, tools, workflows—constantly tweaking and iterating until things make sense. That mindset carries into most areas of my life.
-              </p>
-              <p>
-                I have a lot of hobbies and would probably be considered a serial hobbyist. I’m into cars, photography, and I’m just starting to get into trading card games and vibe coding. I really enjoy the spirit of creating and maker culture in general. Lately, I’ve been interested in getting into 3D printing and designing some slightly whacky products, mostly because I like the process of turning ideas into real things.
-              </p>
-              <p className="text-white font-normal">
-                At the end of the day, I enjoy building things with intention—whether that’s a production product, a design system, or a side project that teaches me something new.
+                Outside of work, I’m a serial hobbyist: I love to cook, shoot photography and tinker with cars, and I’m just getting into trading card games, vibe coding and 3D printing. I apply design thinking to just about everything I do, tweaking and iterating until things make sense.{' '}
+                <span className="text-white font-normal">I enjoy building things with intention, whether that’s a production product, a design system, or a side project that teaches me something new.</span>
               </p>
             </div>
 

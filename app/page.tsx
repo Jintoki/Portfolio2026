@@ -17,6 +17,7 @@ const selectedWorks = [
     summary:
       'Designing in-house AI workflows for regulated enterprise operations. Focused on source grounding, human-in-the-loop verification gates, and turning probabilistic model outputs into clear, auditable decisions.',
     tags: ['In-House AI', 'Human-in-the-Loop', 'Enterprise Systems'],
+    banner: '/backend-gui-dashboard.png',
   },
   {
     num: '02',
@@ -28,6 +29,7 @@ const selectedWorks = [
     summary:
       'Reimagining professional desktop and web trading through a multi-layer snapping workspace, infinite canvas, high-frequency Time & Sales analytics, and a modular Figma master-component architecture.',
     tags: ['Trading Platform', 'Complex Systems', 'Design Architecture'],
+    banner: '/qpro-banner.png',
   },
   {
     num: '03',
@@ -80,7 +82,7 @@ export default function Home() {
     <main className="min-h-screen bg-canvas text-[#ECECEC] pt-24 pb-20">
       <div className="max-w-6xl mx-auto px-6 sm:px-10">
         {/* ================= HERO / EDITORIAL MASTHEAD ================= */}
-        <section className="pt-12 pb-24 border-b border-white/10 space-y-12">
+        <section className="pt-10 sm:pt-12 pb-14 sm:pb-24 border-b border-white/10 space-y-12">
           <div className="space-y-6 max-w-4xl">
             <p className="text-xs uppercase tracking-[0.2em] text-gray-400">
               <span className="whitespace-nowrap">Product Designer</span> &bull;{' '}
@@ -124,7 +126,7 @@ export default function Home() {
         </section>
 
         {/* ================= SELECTED WORK ================= */}
-        <section className="py-24 border-b border-white/10 space-y-10">
+        <section className="py-14 sm:py-24 border-b border-white/10 space-y-10">
           <div className="flex items-baseline justify-between">
             <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Selected Work
@@ -142,8 +144,17 @@ export default function Home() {
               <Link
                 key={work.id}
                 href={work.href}
-                className="group block py-10 transition-colors"
+                className="group block py-8 sm:py-10 transition-colors"
               >
+                {/* Banner: phones only (desktop keeps the compact editorial row) */}
+                <div className="lg:hidden mb-6 aspect-[16/10] overflow-hidden rounded-2xl border border-white/10 bg-surface">
+                  <img
+                    src={getAssetPath(work.banner)}
+                    alt={work.title}
+                    className="h-full w-full object-cover object-left-top"
+                    loading="lazy"
+                  />
+                </div>
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-baseline">
                   {/* Number & Year */}
                   <div className="lg:col-span-3 flex items-baseline gap-3 text-xs text-gray-500">
@@ -186,7 +197,7 @@ export default function Home() {
         </section>
 
         {/* ================= DESIGN FOCUS ================= */}
-        <section className="py-24 border-b border-white/10 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <section className="py-14 sm:py-24 border-b border-white/10 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4">
             <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Approach
@@ -215,7 +226,7 @@ export default function Home() {
         </section>
 
         {/* ================= EXPERIENCE SUMMARY ================= */}
-        <section className="py-24 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <section className="py-14 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4 space-y-2">
             <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Experience

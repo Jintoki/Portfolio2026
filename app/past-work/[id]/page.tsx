@@ -59,6 +59,11 @@ const workData: Record<string, any> = {
     duration: 'Jun 2024 – Feb 2026',
     team: '5 designers, 5 developer teams, 2 product managers',
     hasTabs: true,
+    stats: [
+      { value: '2', label: 'interaction models shipped' },
+      { value: '5', label: 'developer teams partnered with' },
+      { value: '3', label: 'workstreams: interaction, interface, design system' },
+    ],
     tabs: {
       interaction: {
         challenge: {
@@ -215,7 +220,7 @@ export default function WorkDetail({
         </p>
 
         {id === 'ecommerce-redesign' && (
-          <div className="mt-10 border border-white/10 bg-black p-1">
+          <div className="mt-10 rounded-2xl overflow-hidden border border-white/10 bg-black">
             <AutoPlayVideo src={getAssetPath('/qpro-hero-1920.webm')} width="100%" />
           </div>
         )}
@@ -245,6 +250,18 @@ export default function WorkDetail({
           <p className="text-white text-sm">{work.team}</p>
         </div>
       </AnimatedSection>
+
+      {/* Key numbers (only for case studies that define them) */}
+      {work.stats && (
+        <AnimatedSection delay={0.12} className="grid grid-cols-3 gap-3 sm:gap-4 mb-16 -mt-6">
+          {work.stats.map((stat: any, idx: number) => (
+            <div key={idx} className="card-glass p-4 sm:p-6">
+              <div className="text-2xl sm:text-4xl font-semibold tracking-tight text-white">{stat.value}</div>
+              <div className="mt-1 text-[11px] sm:text-sm leading-snug text-gray-400">{stat.label}</div>
+            </div>
+          ))}
+        </AnimatedSection>
+      )}
 
       {/* De-Identified Interactive Mockup for the Enterprise AI Case Study */}
       {work.isDeIdentified && (
