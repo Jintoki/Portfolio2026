@@ -106,7 +106,7 @@ export default function Home() {
                 href="/past-work"
                 className="btn-glass-primary"
               >
-                <span>Selected Work</span>
+                <span>Selected work</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
               <a

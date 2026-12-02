@@ -179,7 +179,7 @@ export default function AboutMe() {
                 className="btn-glass-primary"
               >
                 <Download className="w-3.5 h-3.5" />
-                <span>Download Resume</span>
+                <span>Download resume</span>
               </a>
 
               <button
@@ -187,7 +187,7 @@ export default function AboutMe() {
                 className="btn-glass-secondary"
               >
                 <FileText className="w-3.5 h-3.5" />
-                <span>{showPdfPreview ? 'Hide PDF' : 'Preview Resume'}</span>
+                <span>{showPdfPreview ? 'Hide PDF' : 'Preview resume'}</span>
               </button>
             </div>
 

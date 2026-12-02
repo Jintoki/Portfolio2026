@@ -22,7 +22,7 @@ body {
   /* CTA buttons: rounded, frosted-glass. Static (no animation) and never on
      fixed elements, so the blur stays cheap on iPad. */
   .btn-glass {
-    @apply relative inline-flex items-center gap-2 px-5 py-3 text-xs font-medium uppercase tracking-wider
+    @apply relative inline-flex items-center gap-2 px-5 py-3 text-sm font-medium
       rounded-xl border backdrop-blur-md transition-colors duration-200;
     box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 8px 24px -12px rgb(0 0 0 / 0.6);
   }
