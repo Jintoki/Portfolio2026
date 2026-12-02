@@ -4,6 +4,7 @@ import React from 'react'
 import Link from 'next/link'
 import { ArrowUpRight, Download } from 'lucide-react'
 import { getAssetPath } from '@/utils/assetPath'
+import { isPublished } from '@/utils/caseStudies'
 
 const selectedWorks = [
   {
@@ -76,12 +77,12 @@ const experienceList = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-canvas text-[#ECECEC] pt-24 pb-20 font-sans">
+    <main className="min-h-screen bg-canvas text-[#ECECEC] pt-24 pb-20">
       <div className="max-w-6xl mx-auto px-6 sm:px-10">
         {/* ================= HERO / EDITORIAL MASTHEAD ================= */}
         <section className="pt-12 pb-24 border-b border-white/10 space-y-12">
           <div className="space-y-6 max-w-4xl">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400">
+            <p className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Product Designer &bull; Systems &amp; In-House AI &bull; Toronto
             </p>
 
@@ -102,7 +103,7 @@ export default function Home() {
             <div className="lg:col-span-5 flex flex-wrap lg:justify-end gap-3 pt-1">
               <Link
                 href="/past-work"
-                className="px-5 py-3 bg-white text-black text-xs font-mono uppercase tracking-wider font-medium hover:bg-accent transition-colors inline-flex items-center gap-2"
+                className="px-5 py-3 bg-white text-black text-xs uppercase tracking-wider font-medium hover:bg-accent transition-colors inline-flex items-center gap-2"
               >
                 <span>Selected Work</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -110,7 +111,7 @@ export default function Home() {
               <a
                 href={getAssetPath('/resume.pdf')}
                 download
-                className="px-5 py-3 border border-white/15 hover:border-white/40 text-xs font-mono uppercase tracking-wider text-gray-300 hover:text-white transition-colors inline-flex items-center gap-2"
+                className="px-5 py-3 border border-white/15 hover:border-white/40 text-xs uppercase tracking-wider text-gray-300 hover:text-white transition-colors inline-flex items-center gap-2"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Resume</span>
@@ -122,19 +123,19 @@ export default function Home() {
         {/* ================= SELECTED WORK ================= */}
         <section className="py-24 border-b border-white/10 space-y-10">
           <div className="flex items-baseline justify-between">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
+            <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Selected Work
             </h2>
             <Link
               href="/past-work"
-              className="text-xs font-mono text-gray-500 hover:text-white transition-colors"
+              className="text-xs text-gray-500 hover:text-white transition-colors"
             >
               All Case Studies &rarr;
             </Link>
           </div>
 
           <div className="divide-y divide-white/10">
-            {selectedWorks.map((work) => (
+            {selectedWorks.filter((w) => isPublished(w.id)).map((work) => (
               <Link
                 key={work.id}
                 href={work.href}
@@ -142,7 +143,7 @@ export default function Home() {
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-baseline">
                   {/* Number & Year */}
-                  <div className="lg:col-span-3 flex items-baseline gap-3 font-mono text-xs text-gray-500">
+                  <div className="lg:col-span-3 flex items-baseline gap-3 text-xs text-gray-500">
                     <span className="text-white font-medium">{work.num}</span>
                     <span>&mdash;</span>
                     <span>{work.year}</span>
@@ -162,7 +163,7 @@ export default function Home() {
                       {work.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="text-[11px] font-mono text-gray-500"
+                          className="text-[11px] text-gray-500"
                         >
                           #{tag}
                         </span>
@@ -171,7 +172,7 @@ export default function Home() {
                   </div>
 
                   {/* Context & Arrow */}
-                  <div className="lg:col-span-3 flex lg:justify-end items-center gap-2 font-mono text-xs text-gray-400">
+                  <div className="lg:col-span-3 flex lg:justify-end items-center gap-2 text-xs text-gray-400">
                     <span>{work.context}</span>
                     <ArrowUpRight className="w-4 h-4 text-gray-600 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </div>
@@ -184,7 +185,7 @@ export default function Home() {
         {/* ================= DESIGN FOCUS ================= */}
         <section className="py-24 border-b border-white/10 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
+            <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Approach
             </h2>
           </div>
@@ -213,12 +214,12 @@ export default function Home() {
         {/* ================= EXPERIENCE SUMMARY ================= */}
         <section className="py-24 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4 space-y-2">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
+            <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Experience
             </h2>
             <Link
               href="/about-me"
-              className="inline-block text-xs font-mono text-gray-500 hover:text-white transition-colors pt-1"
+              className="inline-block text-xs text-gray-500 hover:text-white transition-colors pt-1"
             >
               Full Bio &amp; CV &rarr;
             </Link>
@@ -234,7 +235,7 @@ export default function Home() {
                   <span className="text-sm font-medium text-white">{exp.role}</span>
                   <span className="text-sm text-gray-500"> &bull; {exp.company}</span>
                 </div>
-                <div className="font-mono text-xs text-gray-500">
+                <div className="text-xs text-gray-500">
                   {exp.period}
                 </div>
               </div>

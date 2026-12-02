@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div className="space-y-2">
-            <p className="text-xs font-mono uppercase tracking-widest text-gray-500">
+            <p className="text-xs uppercase tracking-widest text-gray-500">
               Andrew Cen &mdash; Toronto, ON
             </p>
             <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white">
@@ -18,7 +18,7 @@ export default function Footer() {
             </h2>
           </div>
 
-          <div className="flex flex-wrap items-center gap-6 text-xs font-mono text-gray-400">
+          <div className="flex flex-wrap items-center gap-6 text-xs text-gray-400">
             <a
               href="mailto:Jin.Lan.Cen@gmail.com"
               className="hover:text-white transition-colors inline-flex items-center gap-1"
@@ -46,7 +46,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-gray-600">
+        <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-gray-600">
           <span>&copy; {new Date().getFullYear()} Andrew Cen</span>
           <span>Product Designer &bull; Toronto, ON</span>
         </div>

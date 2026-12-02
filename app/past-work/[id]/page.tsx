@@ -4,6 +4,7 @@ import TabbedContent from '@/components/TabbedContent'
 import AutoPlayVideo from '@/components/AutoPlayVideo'
 import WhiteLabelAiMockup from '@/components/WhiteLabelAiMockup'
 import { getAssetPath } from '@/utils/assetPath'
+import { PUBLISHED_CASE_STUDIES } from '@/utils/caseStudies'
 
 const workData: Record<string, any> = {
   'in-house-ai-products': {
@@ -178,11 +179,7 @@ const workData: Record<string, any> = {
 }
 
 export async function generateStaticParams() {
-  return [
-    { id: 'in-house-ai-products' },
-    { id: 'ecommerce-redesign' },
-    { id: 'best-buy-b2b-growth' },
-  ]
+  return PUBLISHED_CASE_STUDIES.map((id) => ({ id }))
 }
 
 export default function WorkDetail({
@@ -196,7 +193,7 @@ export default function WorkDetail({
   if (!work) {
     return (
       <main className="min-h-screen flex items-center justify-center bg-canvas text-white">
-        <p className="text-sm font-mono text-gray-400">Case study not found</p>
+        <p className="text-sm text-gray-400">Case study not found</p>
       </main>
     )
   }
@@ -207,7 +204,7 @@ export default function WorkDetail({
 
       {/* Clean Editorial Header */}
       <AnimatedSection className="mb-14 border-b border-white/10 pb-12">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400 mb-3">
+        <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-3">
           {work.subtitle}
         </p>
         <h1 className="text-4xl sm:text-6xl font-bold tracking-tight mb-6 text-white leading-[1.05]">
@@ -230,19 +227,19 @@ export default function WorkDetail({
         className="grid grid-cols-1 md:grid-cols-3 gap-8 pb-14 mb-14 border-b border-white/10 text-xs"
       >
         <div>
-          <h3 className="font-mono uppercase tracking-wider text-gray-500 mb-1.5">
+          <h3 className="uppercase tracking-wider text-gray-500 mb-1.5">
             Role
           </h3>
           <p className="text-white text-sm">{work.role}</p>
         </div>
         <div>
-          <h3 className="font-mono uppercase tracking-wider text-gray-500 mb-1.5">
+          <h3 className="uppercase tracking-wider text-gray-500 mb-1.5">
             Timeline
           </h3>
           <p className="text-white text-sm">{work.duration}</p>
         </div>
         <div>
-          <h3 className="font-mono uppercase tracking-wider text-gray-500 mb-1.5">
+          <h3 className="uppercase tracking-wider text-gray-500 mb-1.5">
             Scope
           </h3>
           <p className="text-white text-sm">{work.team}</p>
@@ -253,10 +250,10 @@ export default function WorkDetail({
       {work.isDeIdentified && (
         <AnimatedSection delay={0.12} className="mb-16 space-y-4">
           <div className="flex items-baseline justify-between">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
+            <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Removed-Label Interactive Schematic
             </h2>
-            <span className="text-[11px] font-mono text-gray-500">
+            <span className="text-[11px] text-gray-500">
               Sanitized Representation
             </span>
           </div>
@@ -267,7 +264,7 @@ export default function WorkDetail({
       {/* Overall Context */}
       {work.journey && (
         <AnimatedSection delay={0.15} className="mb-16">
-          <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400 mb-4">
+          <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4">
             Context
           </h2>
           <p className="text-base sm:text-lg text-gray-200 font-light leading-relaxed whitespace-pre-line">
@@ -293,7 +290,7 @@ export default function WorkDetail({
                   <div className="text-2xl sm:text-3xl font-semibold text-white">
                     {metric.value}
                   </div>
-                  <div className="font-mono text-xs text-gray-400">
+                  <div className="text-xs text-gray-400">
                     {metric.label}
                   </div>
                 </div>

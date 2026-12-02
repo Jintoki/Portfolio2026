@@ -93,7 +93,7 @@ export default function AboutMe() {
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-24">
         {/* Clean Editorial Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400">
+          <p className="text-xs uppercase tracking-[0.2em] text-gray-400">
             About &amp; Curriculum Vitae
           </p>
           <motion.h1
@@ -121,7 +121,7 @@ export default function AboutMe() {
               />
             </div>
 
-            <div className="space-y-2 font-mono text-xs text-gray-400">
+            <div className="space-y-2 text-xs text-gray-400">
               <div className="flex items-center justify-between py-1.5 border-b border-white/10">
                 <span>Location</span>
                 <span className="text-white">Toronto, ON</span>
@@ -171,7 +171,7 @@ export default function AboutMe() {
               </p>
             </div>
 
-            <div className="pt-2 flex flex-wrap items-center gap-3 font-mono text-xs">
+            <div className="pt-2 flex flex-wrap items-center gap-3 text-xs">
               <a
                 href={getAssetPath('/resume.pdf')}
                 download
@@ -204,7 +204,7 @@ export default function AboutMe() {
 
         {/* Experience Section */}
         <section className="border-b border-white/10 pb-24 space-y-12">
-          <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
+          <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
             Experience
           </h2>
 
@@ -214,7 +214,7 @@ export default function AboutMe() {
                 <div className="lg:col-span-4 space-y-1">
                   <div className="text-lg font-medium text-white">{item.company}</div>
                   <div className="text-sm text-gray-400">{item.role}</div>
-                  <div className="font-mono text-xs text-gray-500 pt-1">
+                  <div className="text-xs text-gray-500 pt-1">
                     {item.period} &bull; {item.location}
                   </div>
                 </div>
@@ -234,7 +234,7 @@ export default function AboutMe() {
         {/* Education & Capabilities */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-6 space-y-8">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
+            <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Education
             </h2>
 
@@ -245,13 +245,13 @@ export default function AboutMe() {
           </div>
 
           <div className="lg:col-span-6 space-y-8">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-gray-400">
+            <h2 className="text-xs uppercase tracking-[0.2em] text-gray-400">
               Methods &amp; Toolkit
             </h2>
 
             <div className="space-y-6">
               <div>
-                <div className="text-xs font-mono uppercase tracking-wider text-gray-500 mb-3">
+                <div className="text-xs uppercase tracking-wider text-gray-500 mb-3">
                   UXD / UXR Methods
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -267,7 +267,7 @@ export default function AboutMe() {
               </div>
 
               <div>
-                <div className="text-xs font-mono uppercase tracking-wider text-gray-500 mb-3">
+                <div className="text-xs uppercase tracking-wider text-gray-500 mb-3">
                   Tools
                 </div>
                 <div className="flex flex-wrap gap-2">

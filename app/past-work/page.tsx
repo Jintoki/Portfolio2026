@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
 import { getAssetPath } from '@/utils/assetPath'
+import { isPublished } from '@/utils/caseStudies'
 
 const workItems = [
   {
@@ -50,7 +51,7 @@ export default function PastWork() {
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-16">
         {/* Clean Editorial Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400">
+          <p className="text-xs uppercase tracking-[0.2em] text-gray-400">
             Selected Work
           </p>
           <motion.h1
@@ -64,7 +65,7 @@ export default function PastWork() {
 
         {/* Clean Editorial List */}
         <div className="divide-y divide-white/10">
-          {workItems.map((item, index) => (
+          {workItems.filter((item) => isPublished(item.id)).map((item, index) => (
             <motion.div
               key={item.id}
               initial={{ opacity: 0, y: 20 }}
@@ -75,11 +76,11 @@ export default function PastWork() {
               <Link href={`/past-work/${item.id}/`} className="group block">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                   {/* Left Metadata (3 cols) */}
-                  <div className="lg:col-span-3 space-y-1.5 font-mono text-xs">
+                  <div className="lg:col-span-3 space-y-1.5 text-xs">
                     <div className="text-gray-400">
                       <span className="text-white font-medium">{item.num}</span> &mdash; {item.year}
                     </div>
-                    <div className="text-gray-300 font-sans text-sm">{item.company}</div>
+                    <div className="text-gray-300 text-sm">{item.company}</div>
                     <div className="text-[11px] text-gray-500 pt-1">{item.status}</div>
                   </div>
 
@@ -100,7 +101,7 @@ export default function PastWork() {
                       {item.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="font-mono text-[11px] text-gray-500"
+                          className="text-[11px] text-gray-500"
                         >
                           #{tag}
                         </span>

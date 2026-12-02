@@ -28,7 +28,7 @@ export default function Photography() {
       <div className="max-w-6xl mx-auto px-6 sm:px-10 space-y-14">
         {/* Clean Header */}
         <section className="border-b border-white/10 pb-10 space-y-3">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-400">
+          <p className="text-xs uppercase tracking-[0.2em] text-gray-400">
             Visual Archive
           </p>
           <motion.h1
@@ -104,7 +104,7 @@ export default function Photography() {
                 />
               </div>
 
-              <div className="w-full pt-4 flex items-center justify-between font-mono text-xs text-gray-400">
+              <div className="w-full pt-4 flex items-center justify-between text-xs text-gray-400">
                 <span>
                   {images.find((img) => img.id === selectedImage)?.alt}
                 </span>
