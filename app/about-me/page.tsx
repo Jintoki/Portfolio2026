@@ -171,11 +171,12 @@ export default function AboutMe() {
               </p>
             </div>
 
-            <div className="pt-2 flex flex-wrap items-center gap-3 text-xs">
+            <div className="relative pt-2 flex flex-wrap items-center gap-3 text-xs">
+              <div aria-hidden className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 h-20 w-64 rounded-full bg-accent/25 blur-2xl" />
               <a
                 href={getAssetPath('/resume.pdf')}
                 download
-                className="px-5 py-3 bg-white text-black font-medium uppercase tracking-wider hover:bg-accent transition-colors inline-flex items-center gap-2"
+                className="btn-glass-primary"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Download Resume</span>
@@ -183,7 +184,7 @@ export default function AboutMe() {
 
               <button
                 onClick={() => setShowPdfPreview(!showPdfPreview)}
-                className="px-5 py-3 border border-white/15 hover:border-white/40 text-gray-300 hover:text-white uppercase tracking-wider transition-colors inline-flex items-center gap-2"
+                className="btn-glass-secondary"
               >
                 <FileText className="w-3.5 h-3.5" />
                 <span>{showPdfPreview ? 'Hide PDF' : 'Preview Resume'}</span>

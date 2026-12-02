@@ -100,10 +100,11 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="lg:col-span-5 flex flex-wrap lg:justify-end gap-3 pt-1">
+            <div className="relative lg:col-span-5 flex flex-wrap lg:justify-end gap-3 pt-1">
+              <div aria-hidden className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 h-20 w-64 rounded-full bg-accent/25 blur-2xl" />
               <Link
                 href="/past-work"
-                className="px-5 py-3 bg-white text-black text-xs uppercase tracking-wider font-medium hover:bg-accent transition-colors inline-flex items-center gap-2"
+                className="btn-glass-primary"
               >
                 <span>Selected Work</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -111,7 +112,7 @@ export default function Home() {
               <a
                 href={getAssetPath('/resume.pdf')}
                 download
-                className="px-5 py-3 border border-white/15 hover:border-white/40 text-xs uppercase tracking-wider text-gray-300 hover:text-white transition-colors inline-flex items-center gap-2"
+                className="btn-glass-secondary"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Resume</span>
