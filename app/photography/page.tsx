@@ -20,6 +20,15 @@ const images = [
   { id: 10, src: '/495991419_3752237925073893_4865279785435158375_n-d31d448c-6443-4578-a3bb-473bc0e6decf.png', alt: 'Cityscape with Mount Fuji' },
 ]
 
+// Intrinsic pixel sizes [width, height]. Used to reserve the right space for
+// each photo, so the masonry columns don't shift while images lazy-load.
+const sizes: Record<number, [number, number]> = {
+  1: [1511, 2015], 2: [1440, 891], 3: [1509, 2048], 4: [1613, 2015],
+  5: [2048, 1358], 6: [1365, 2048], 7: [1155, 2048], 8: [2048, 1358],
+  9: [1440, 893], 10: [2048, 1365], 11: [2048, 1358], 12: [2048, 1365],
+  13: [1528, 2015],
+}
+
 export default function Photography() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null)
 
@@ -40,36 +49,26 @@ export default function Photography() {
           </motion.h1>
         </section>
 
-        {/* Clean Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        {/* Masonry: 2 columns on phones, 3 on tablets, 4 on desktop. Each photo
+            keeps its own aspect ratio and the columns balance themselves. */}
+        <div className="columns-2 md:columns-3 lg:columns-4 gap-3 sm:gap-4">
           {images.map((img, index) => {
-            let colSpan = ''
-            let aspectRatio = '1'
-
-            if (img.id === 1) {
-              colSpan = 'md:col-span-2 md:row-span-2'
-              aspectRatio = '1'
-            } else if (img.id === 2 || img.id === 3 || img.id === 5 || img.id === 8 || img.id === 11) {
-              colSpan = 'md:col-span-2'
-              aspectRatio = '2/1'
-            } else if (img.id === 10) {
-              colSpan = 'md:col-span-3 lg:col-span-4'
-              aspectRatio = '4/1'
-            }
-
+            const [w, h] = sizes[img.id]
             return (
               <motion.div
                 key={img.id}
-                initial={{ opacity: 0, scale: 0.98 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: index * 0.03 }}
-                className={`relative overflow-hidden bg-surface cursor-pointer group ${colSpan}`}
-                style={{ aspectRatio }}
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: Math.min(index, 8) * 0.04 }}
+                className="relative mb-3 sm:mb-4 break-inside-avoid overflow-hidden bg-surface cursor-pointer group"
+                style={{ aspectRatio: `${w} / ${h}` }}
                 onClick={() => setSelectedImage(img.id)}
               >
                 <img
                   src={getAssetPath(img.src)}
                   alt={img.alt}
+                  width={w}
+                  height={h}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   loading="lazy"
                 />
