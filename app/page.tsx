@@ -135,7 +135,7 @@ export default function Home() {
           </div>
 
           <div className="divide-y divide-white/10">
-            {selectedWorks.filter((w) => isPublished(w.id)).map((work) => (
+            {selectedWorks.filter((w) => isPublished(w.id)).map((work, i) => (
               <Link
                 key={work.id}
                 href={work.href}
@@ -144,7 +144,7 @@ export default function Home() {
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-baseline">
                   {/* Number & Year */}
                   <div className="lg:col-span-3 flex items-baseline gap-3 text-xs text-gray-500">
-                    <span className="text-white font-medium">{work.num}</span>
+                    <span className="text-white font-medium">{String(i + 1).padStart(2, '0')}</span>
                     <span>&mdash;</span>
                     <span>{work.year}</span>
                   </div>

@@ -78,7 +78,7 @@ export default function PastWork() {
                   {/* Left Metadata (3 cols) */}
                   <div className="lg:col-span-3 space-y-1.5 text-xs">
                     <div className="text-gray-400">
-                      <span className="text-white font-medium">{item.num}</span> &mdash; {item.year}
+                      <span className="text-white font-medium">{String(index + 1).padStart(2, '0')}</span> &mdash; {item.year}
                     </div>
                     <div className="text-gray-300 text-sm">{item.company}</div>
                     <div className="text-[11px] text-gray-500 pt-1">{item.status}</div>
